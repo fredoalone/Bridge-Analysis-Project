@@ -107,7 +107,7 @@ with open('Project files/Selected DiB/2023_02_20T03_10_53.csv', mode='r') as fil
                 print('Nonnumerical measurement found!')
 
     print(valid_count)
-
+#else: try, except was a concept I added to the code from ChatGPT to optimize and clean the data correctly. 
 
     if valid_count > 0:
         average_acceleration_1 = total_acceleration_1/valid_count
