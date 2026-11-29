@@ -2,7 +2,7 @@
 
 1. Introduction
 
-This project looks at and analyses the strain and acceleration data collected at the Vaenersborg Bridge in Sweden. The objective is to look at the fluctuations in the data and spot any anomalous changes in strain and acceleration, building on the knowledge acquired in the Python Intermediate course at ReDi School of Digital Integration.
+This project investigates and analyses the strain and acceleration data collected at the Vaenersborg Bridge in Sweden. The objective is to look at the fluctuations in the data and spot any anomalous changes in strain and acceleration, building on the knowledge acquired in the Python Intermediate course at ReDi School of Digital Integration.
 The data for this task were obtained from Zenodo and are published by Leander et al. (2023). The dataset consists of 64 CSV files of bridge openings. From the 64 files, I selected 6, 5 of which were selected at random and one of which (as per Leander et al. 2023) had a large amount of damage.
 The Leander et al. (2023) research is a holistic study of structural damage, and my scope of work is simply to identify and compare any unusual strain and acceleration changes. 
 
