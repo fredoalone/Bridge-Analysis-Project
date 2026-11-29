@@ -38,9 +38,8 @@ i. I applied OOP by creating a separate Python file named bridge_oop.py, which c
 ii. This class is meant to calculate the experimental thresholds and find abnormal changes in the strain and acceleration measurements. 
 iii. I established a reference strain difference factor of 2.5 and a reference acceleration difference factor of 4.0. 
 iv. I used the results from the first CSV file, which was from February 20, 2023 (2023_02_20T03_10_53.csv) to obtain the threshold and then compared the other 5 files to this threshold found in the February 20, 2023 file. 
-v. I also selected strain_list_10 and acceleration_list_5 due to time constraints and discovered their thresholds. 
-vi. SG10 threshold = 100.20, A5 Threshold = 0.24804. 
-vii. These values and factors were chosen for the purpose of the project and are not established or published structural safety limits. 
+v. Strain threshold = 100.20, Acceleration Threshold = 0.24804. 
+vi. These values and factors were chosen for the purpose of the project and are not established or published structural safety limits. 
 
 3.0. Conclusion 
 
