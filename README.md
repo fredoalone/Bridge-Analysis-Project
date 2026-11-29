@@ -42,4 +42,5 @@ The project is a good example of the application of a number of the Python conce
 
 4.0 References 
 1.  KTH-Zenodo community URL: https://doi.org/10.5281/zenodo.8300495
-2.  John Leander, Jacob Nyman, Raid Karoumi, Peter Rosengren, Gunnar Johansson. Dataset for damage detection retrieved from a monitored bridge pre and post verified damage. Volume 51, 2023, 109729, ISSN 2352-3409, https://doi.org/10.1016/j.dib.2023.109729. (https://www.sciencedirect.com/science/article/pii/S2352340923008004) 
+2.  John Leander, Jacob Nyman, Raid Karoumi, Peter Rosengren, Gunnar Johansson. Dataset for damage detection retrieved from a monitored bridge pre and post verified damage. Volume 51, 2023, 109729, ISSN 2352-3409, https://doi.org/10.1016/j.dib.2023.109729. (https://www.sciencedirect.com/science/article/pii/S2352340923008004)
+3.  NB: OpenAI was used for brainstorming, drafting, and clarifying ideas for this project.   
