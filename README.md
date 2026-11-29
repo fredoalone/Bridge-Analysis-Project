@@ -1,11 +1,12 @@
 # Bridge-Analysis-Project
 
 1. Introduction
-This project investigates and analyses strain and acceleration measurements that were recorded from the Vaenersborg Bridge in Sweden. The project aims to analyse fluctuations in the bridge measurements and identify unusual changes in strain and acceleration using the understanding and knowledge acquired in the Python Intermediate Course at ReDi School of Digital Integration.
-The data used for this task were downloaded from Zenodo and published by the author Leander et al. (2023). The dataset contained 64 CSV files of bridge opening events. Out of these 64, I selected 6, of which 5 CSV files were selected at random, and one CSV file, according to Leander et al. (2023) had a significant amount of damage. 
-The research published by Leander et al (2023) is holistic research that tackles structural damage but my scope of work is just limited to identifying and comparing unusual strain and acceleration changes. 
+This project looks at and analyses the strain and acceleration data collected at the Vaenersborg Bridge in Sweden. The objective is to look at the fluctuations in the data and spot any anomalous changes in strain and acceleration, building on the knowledge acquired in the Python Intermediate course at ReDi School of Digital Integration.
+The data for this task were obtained from Zenodo and are published by Leander et al. (2023). The dataset consists of 64 CSV files of bridge openings. From the 64 files, I selected 6, 5 of which were selected at random and one of which (as per Leander et al. 2023) had a large amount of damage.
+The Leander et al. (2023) research is a holistic study of structural damage, and my scope of work is simply to identify and compare any unusual strain and acceleration changes. 
 
 2. Methodology
+
 2.1. Data Collection
 The original dataset for this project was downloaded from Zenodo and contains 64 CSV recordings of bridge sensor measurements. 
 For this project, I selected six CSV files recorded on different dates. These recording were chosen at random alongside with the recording on March 9, 2023 where Leander et al. (2023) examined and recorded a structural fracture.
@@ -38,3 +39,6 @@ vii. These values and factors were chosen for the purpose of the project and are
 3.0. Conclusion 
 The project is a good example of the application of a number of the Python concepts we've looked at in the Intermediate Python course. It makes use of CSV files, lists, loops, conditionals, functions, exception handling, data visualization, importing modules, and OOP.
 
+4.0 References 
+1.  KTH-Zenodo community URL: https://doi.org/10.5281/zenodo.8300495
+2.  John Leander, Jacob Nyman, Raid Karoumi, Peter Rosengren, Gunnar Johansson. Dataset for damage detection retrieved from a monitored bridge pre and post verified damage. Volume 51, 2023, 109729, ISSN 2352-3409, https://doi.org/10.1016/j.dib.2023.109729. (https://www.sciencedirect.com/science/article/pii/S2352340923008004)
